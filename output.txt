@@ -1,0 +1,79 @@
+Invoice #000001
+GPW Architects
+123 Seaside Boulevard
+San Baytown, CA 98765
+(555) 555-5555
+company@email.com | website.com
+Bill to:
+Date of Issue:
+Date of Work:
+Jane Smith
+01/02/24
+8/15/23-12/31/23
+1234 Elmwood Avenue
+Sunville, CA 98765
+(555) 555-5555
+Payment Due:
+client@email.com
+03/02/24
+Labor
+Item
+Description
+Hours
+Rate
+Amount
+Consultations
+30
+150
+$4,500.00
+Site Analysis
+50
+$100.00
+$5,000.00
+Renderings and
+Presentations
+50
+100
+$5,000.00
+Feasibility Study
+Master planning, programming
+60
+100
+$6,000.00
+Design
+Development
+Includes schematic design
+300
+$120.00
+$36,000.00
+Construction
+Architectural, structural, mechanical
+Documents
+and electrical plans
+400
+120
+$48,000.00
+Permitting
+30
+$100.00
+$3,000.00
+Project
+Management
+50
+$100.00
+$5,000.00
+Reimbursable
+Expenses
+Printing, models, etc.
+N/A
+N/A
+$4,000.00
+Subtotal
+$116,500.00
+Discounts
+N/A
+Taxes (%)
+$8,446.25
+Total Balance Due
+$124,946.25
+Invoice provided by houzz.com/pro
